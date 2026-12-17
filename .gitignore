@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+enhezbat_yar.db
+instance/
+.pytest_cache/
